@@ -1,0 +1,12 @@
+     1	FROM node:18-alpine
+     2	
+     3	WORKDIR /app
+     4	
+     5	COPY package*.json ./
+     6	
+     7	RUN npm install --production
+     8	
+     9	COPY . .
+    10	
+    11	CMD ["node", "index.js"]
+    12	

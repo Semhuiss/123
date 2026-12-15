@@ -1,0 +1,26 @@
+{
+  "name": "household-quest-bot",
+  "version": "1.0.0",
+  "description": "Telegram бот для распределения бытовых задач между парой",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node --watch bot.js",
+    "build": "node --check bot.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "household",
+    "tasks"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "telegraf": "^4.16.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
